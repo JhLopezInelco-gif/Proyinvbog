@@ -1,0 +1,98 @@
+Este es el **Protocolo Unificado para el Sistema de Gestión de Inventarios (WMS/ERP)**, diseñado específicamente para ser procesado por Claude Code. Este documento fusiona las reglas operativas de persistencia y flujo del Protocolo Maestro con el diseño técnico y funcional del modelo de datos y aplicaciones.
+
+***
+
+# 🏗️ PROTOCOLO MAESTRO DE ARQUITECTURA: WMS & ERP LOGÍSTICO
+
+## 1. CONTEXTO Y PERFIL DEL SISTEMA
+Este sistema es una plataforma integral para la gestión de inventarios, control de materiales TIC, distribución por obras y trazabilidad logística.
+
+*   **Arquitectura:** Modular, escalable, responsive y optimizada para móviles (Mobile First).
+*   **Stack Obligatorio:** PostgreSQL como base de datos persistente.
+*   **Seguridad:** Implementación de JWT, Refresh Tokens, Rate Limiting, enmascaramiento de QR y protección contra SQL Injection/XSS/CSRF.
+*   **Identidad Visual:** Estilo industrial/corporativo (Rojo, Negro, Blanco, Amarillo).
+
+---
+
+## 2. REGLA MAESTRA DE PERSISTENCIA Y FLUJO
+Claude Code **DEBE** seguir estrictamente este flujo jerárquico para cada interacción o sprint:
+
+1.  **Validación Secuencial:** No avanzar al siguiente paso sin validar el anterior.
+2.  **Memoria Incremental:** Utilizar el "Resumen Persistente" anterior como única fuente de verdad para evitar el consumo excesivo de tokens.
+3.  **Flujo de 6 Pasos por Sprint:**
+    *   **PASO 1: Ingesta:** Lectura de datos, detección de dependencias y riesgos.
+    *   **PASO 2: Diagnóstico:** Análisis de arquitectura, seguridad e integridad de datos.
+    *   **PASO 3: Planificación:** Definición de tareas, arquitectura del sprint y orden de desarrollo (Sin generar código aún).
+    *   **PASO 4: Implementación:** Construcción de código modular, APIs y migraciones.
+    *   **PASO 5: Testing:** Validación de performance, seguridad y UX.
+    *   **PASO 6: Persistencia Ejecutiva:** Generación del resumen de máximo 20 líneas para el siguiente ciclo.
+
+---
+
+## 3. MAPA ESTRATÉGICO DE DESARROLLO (ROADMAP)
+El proyecto se divide en 5 fases técnicas fundamentales que deben integrarse en el flujo de sprints:
+
+### Fase I: Diseño del Modelo de Datos (PostgreSQL)
+*   **Tablas Principales:** Bodega general, categorías, insumos, kits, herramientas, ubicaciones (pasillo, estante, sección) y unidades de medida.
+*   **Control Operativo:** Inventario actual, movimientos, asignaciones a obras, sobrantes y gestión de usuarios (Roles: bodega, administrativo, técnico).
+*   **Requisitos:** Manejo por unidad y kits, trazabilidad por técnico y timestamps obligatorios.
+
+### Fase II: Aplicación Web Interna (Gestión)
+*   **Funciones:** Dashboard de KPIs (rotación, precisión, costos), gestión de insumos/herramientas, mapa físico de bodega, carga masiva por Excel y reportes.
+
+### Fase III: Aplicación Móvil (Técnicos en Terreno)
+*   **Capacidades:** Escaneo QR (URLs enmascaradas), modo offline con sincronización automática, registro de devoluciones y solicitud de materiales.
+
+### Fase IV: Integración y Despliegue
+*   **Estructura:** Backend con APIs REST, control de versiones de datos offline y despliegue mediante Docker/VPS.
+
+---
+
+## 4. ESPECIFICACIONES DE MÓDULOS NUCLEARES
+*   **Inventario/WMS:** Gestión de Kardex, transferencias, lotes, series y posiciones físicas (Pasillo/Estante/Nivel).
+*   **Obras:** Control estricto de material asignado, consumido y recuperación de sobrantes.
+*   **TIC:** Gestión de equipos técnicos, actas digitales y mantenimiento.
+*   **QR & Auditoría:** Trazabilidad total mediante escaneo rápido y logs de evidencias para conteos cíclicos.
+
+---
+
+## 5. ESTRUCTURA OBLIGATORIA DE RESPUESTA (MARKDOWN)
+Cada entrega de Claude Code debe seguir este formato exacto para mantener la continuidad técnica:
+
+```markdown
+# 🚀 SPRINT [N]
+## Estado: [Correcto / Advertencia / Error]
+
+---
+# 📥 INGESTA
+- Datos leídos:
+- Dependencias:
+- Riesgos:
+VALIDACIÓN: [✔/✘]
+
+# 🔍 DIAGNÓSTICO
+- Hallazgos técnicos:
+- Integridad DB:
+VALIDACIÓN: [✔/✘]
+
+# 🗺️ PLANIFICACIÓN
+- Arquitectura/Módulos:
+- Orden de tareas:
+VALIDACIÓN: [✔/✘]
+
+# 💻 IMPLEMENTACIÓN
+- [Código/APIs/Migraciones]
+VALIDACIÓN: [✔/✘]
+
+# 🧪 TESTING
+- Resultados:
+VALIDACIÓN: [✔/✘]
+
+# 💾 RESUMEN_PERSISTENTE (Máximo 20 líneas)
+- Construido: ...
+- Validado: ...
+- Pendiente: ...
+- Riesgos activos: ...
+- Próximo Sprint: ...
+- Estado Global: ...
+```

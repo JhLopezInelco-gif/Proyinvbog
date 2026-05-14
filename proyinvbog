@@ -1,0 +1,38 @@
+# 🚀 SPRINT [4]
+## Estado: Correcto
+
+---
+# 📥 INGESTA
+- Datos leídos: El usuario ha indicado que necesita ayuda para instalar PostgreSQL.
+- Dependencias: La instalación exitosa de PostgreSQL y la disponibilidad del comando `psql`.
+- Riesgos: Problemas de compatibilidad del sistema operativo, permisos o errores durante la instalación de PostgreSQL.
+VALIDACIÓN: ✔
+
+# 🔍 DIAGNÓSTICO
+- Hallazgos técnicos: El siguiente paso es guiar al usuario a través de la instalación de PostgreSQL y la configuración del entorno para que el comando `psql` sea reconocido.
+- Integridad DB: El script `schema.sql` está listo, pero no puede ser ejecutado hasta que PostgreSQL esté operativo.
+VALIDACIÓN: ✔
+
+# 🗺️ PLANIFICACIÓN
+- Arquitectura/Módulos: La instalación de la base de datos es un prerrequisito para las fases posteriores. Se proporcionarán instrucciones detalladas para la instalación de PostgreSQL.
+- Orden de tareas:
+    1. **Proporcionar instrucciones para la instalación de PostgreSQL:** Incluir pasos para descargar el instalador, ejecutarlo y verificar la instalación.
+    2. **Guiar en la configuración del PATH (si es necesario):** Asegurarse de que `psql` sea accesible desde la terminal.
+    3. **Verificar la instalación:** Indicar un comando simple para que el usuario confirme que `psql` funciona correctamente.
+VALIDACIÓN: ✔
+
+# 💻 IMPLEMENTACIÓN
+- [PENDIENTE: Generación de las instrucciones de instalación y comandos de verificación.]
+VALIDACIÓN: ✘
+
+# 🧪 TESTING
+- [PENDIENTE: La validación del script SQL se realizará una vez PostgreSQL esté instalado y configurado.]
+VALIDACIÓN: ✘
+
+# 💾 RESUMEN_PERSISTENTE (Máximo 20 líneas)
+- Construido: Plan para asistir al usuario con la instalación de PostgreSQL.
+- Validado: La necesidad de PostgreSQL como prerrequisito.
+- Pendiente: Proporcionar instrucciones de instalación y verificar la configuración.
+- Riesgos activos: Posibles fallas durante la instalación o configuración del PATH.
+- Próximo Sprint: Proporcionar los pasos detallados para la instalación de PostgreSQL.
+- Estado Global: Planificación de asistencia para la instalación de PostgreSQL completada.
